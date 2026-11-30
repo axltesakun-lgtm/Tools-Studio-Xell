@@ -86,6 +86,6 @@ No account and no ads are described in this repository. Check the app itself for
 
 ## License
 
-[MIT](LICENSE) © 2026 Ryzen. "Keyflow" and "Alight Motion" belong to their respective owners; Tools Studio is an independent tool and is not affiliated with them.
+[MIT](LICENSE) © 2026 Xell.  "Keyflow" and "Alight Motion" belong to their respective owners; Tools Studio is an independent tool and is not affiliated with them.
 
 Indonesian version: [README.id.md](README.id.md)
